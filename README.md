@@ -44,6 +44,7 @@ I upload my daily leetcode questions here(if done so)
 | [0389-find-the-difference](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0567-permutation-in-string) |
+| [0771-jewels-and-stones](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0771-jewels-and-stones) |
 | [0844-backspace-string-compare](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1108-defanging-an-ip-address) |
@@ -60,6 +61,7 @@ I upload my daily leetcode questions here(if done so)
 | [0217-contains-duplicate](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0389-find-the-difference) |
 | [0567-permutation-in-string](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0567-permutation-in-string) |
+| [0771-jewels-and-stones](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0771-jewels-and-stones) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
