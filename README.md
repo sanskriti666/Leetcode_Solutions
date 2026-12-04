@@ -39,6 +39,7 @@ I upload my daily leetcode questions here(if done so)
 | [0022-generate-parentheses](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0058-length-of-last-word) |
+| [0168-excel-sheet-column-title](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0344-reverse-string](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0392-is-subsequence) |
@@ -70,6 +71,7 @@ I upload my daily leetcode questions here(if done so)
 ## Math
 |  |
 | ------- |
+| [0168-excel-sheet-column-title](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0168-excel-sheet-column-title) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
