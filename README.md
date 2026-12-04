@@ -17,6 +17,7 @@ I upload my daily leetcode questions here(if done so)
 | [0875-koko-eating-bananas](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -82,6 +83,7 @@ I upload my daily leetcode questions here(if done so)
 |  |
 | ------- |
 | [0168-excel-sheet-column-title](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0168-excel-sheet-column-title) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
