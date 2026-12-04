@@ -21,6 +21,7 @@ I upload my daily leetcode questions here(if done so)
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1528-shuffle-string](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1672-richest-customer-wealth](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1672-richest-customer-wealth) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Two Pointers
@@ -213,4 +214,8 @@ I upload my daily leetcode questions here(if done so)
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/sanskriti666/Leetcode_Solutions/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
